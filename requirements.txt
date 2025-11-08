@@ -1,0 +1,3 @@
+python-dotenv==1.0.1
+uvloop==0.20.0 ; platform_system != "Windows"
+ujson==5.10.0
